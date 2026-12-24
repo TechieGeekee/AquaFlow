@@ -11,6 +11,7 @@ def initialize_firebase():
         # Try to find service account key
         service_account_paths = [
             'serviceAccountKey.json',
+            '../serviceAccountKey.json',
             'firebase-key.json',
             'config/serviceAccountKey.json',
             'water-monitoring-dashboard/serviceAccountKey.json'

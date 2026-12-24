@@ -1,4 +1,19 @@
-# Environment variables & secrets
+# Secrets
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
+serviceAccountKey*.json
+!serviceAccountKey.example.json
+firebase-key.json
+key.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Written by setup_firebase.py
+firebase_config.json
+
+.DS_Store
